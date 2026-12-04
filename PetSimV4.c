@@ -103,7 +103,12 @@ int main(){
                         cycles++;
                     }
                     numofPets--;
-                    j = 0;
+                    if (n < j) {
+                        j--;
+                    } else if (n == j) {
+                        j = 0;
+                    }
+                    n--;
                 }
             }
             turn += 1;
